@@ -7,14 +7,14 @@
     <language>en</language>
     <item>
       <title>Version 1.0.1</title>
-      <pubDate>Sat, 26 Dec 2026 16:07:35 +0000</pubDate>
+      <pubDate>Sat, 26 Dec 2026 16:14:50 +0000</pubDate>
       <sparkle:version>86</sparkle:version>
       <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <enclosure
         url="https://github.com/fuatu/homebrew-wireveil/releases/download/v1.0.1/Wireveil-1.0.1.dmg"
-        sparkle:edSignature="SXm/KzlixIRcNBKDK2x7EsLmr8kcq/PDPGBVvwfiBl0VzpzRfNZFRziQyb3a9Gso86TSb69yBPs0SWrQ72QSDw=="
-        length="21313344"
+        sparkle:edSignature="qbCa4VSgwynEimzy5b7hkrCMCUWYLQlkNJM/a9p5xF2rLpmw965rp4vpzF7Y3xwqcXS/Q2uX25zrCpwYrkNRDw=="
+        length="21319821"
         type="application/octet-stream" />
     </item>
   </channel>
