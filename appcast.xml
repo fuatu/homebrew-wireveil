@@ -6,15 +6,15 @@
     <description>Most recent updates to Wireveil for macOS.</description>
     <language>en</language>
     <item>
-      <title>Version 1.0.2</title>
-      <pubDate>Sat, 26 Dec 2026 16:40:37 +0000</pubDate>
-      <sparkle:version>87</sparkle:version>
-      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+      <title>Version 1.0.3</title>
+      <pubDate>Wed, 30 Dec 2026 16:29:30 +0000</pubDate>
+      <sparkle:version>88</sparkle:version>
+      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <enclosure
-        url="https://github.com/fuatu/homebrew-wireveil/releases/download/v1.0.2/Wireveil-1.0.2.dmg"
-        sparkle:edSignature="epmhQSjD9KtaDW7LBoHwWc0StbasCRZxT3dq/bhVZ35hiLWACuOZyQZX8JNfXaczqFrXjSaeM8jygci2L4WwBw=="
-        length="21351179"
+        url="https://github.com/fuatu/homebrew-wireveil/releases/download/v1.0.3/Wireveil-1.0.3.dmg"
+        sparkle:edSignature="WyDHLa4vr+paWYfRyEz+3YWMFo9N6+u1iAyVcrgcQRqeBUMACIp8LiWRiQRbCimrKBWzwxfw9xjeIXsfzpHcBg=="
+        length="21399704"
         type="application/octet-stream" />
     </item>
   </channel>
