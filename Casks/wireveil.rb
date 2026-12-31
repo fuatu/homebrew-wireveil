@@ -1,6 +1,6 @@
 cask "wireveil" do
   version "1.0.5"
-  sha256 "8dc2929d4ad6d6d1eaf7c644e7995a9f29ae56c609ae5f286196c64eb68fa108"
+  sha256 "24fb9f59cf05fa93673e3f43a2d583b50c484a30f578b0cd478ecccffa990fd6"
 
   url "https://github.com/fuatu/homebrew-wireveil/releases/download/v#{version}/Wireveil-#{version}.dmg"
   name "Wireveil"
